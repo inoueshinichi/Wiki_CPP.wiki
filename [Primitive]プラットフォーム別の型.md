@@ -1,5 +1,6 @@
 ### 参考
 + https://learn.microsoft.com/ja-jp/cpp/cpp/data-type-ranges?view=msvc-170
++ https://ja.wikipedia.org/wiki/%E5%8D%8A%E7%B2%BE%E5%BA%A6%E6%B5%AE%E5%8B%95%E5%B0%8F%E6%95%B0%E7%82%B9%E6%95%B0
 
 ### 整数
 | 組み込み型 | 値の範囲 | バイト数 | ビット数 | 主なエイリアス |
@@ -19,5 +20,12 @@
 
 ### 浮動小数点数
 | 組み込み型 | 値の範囲 | バイト数 | ビット数 | 主なエイリアス |
+| :--: | :--: | :-- | :-- | :-- |
 | float | 3.4E +/- 38 (7 桁) | 4 | 32 | なし |
 | double | 1.7E +/- 308 (15 桁) | 8 | 64 | long double |
+
+### 半精度浮動小数点数
++ IEEE754-2008でbinary16として公式化された
++ 型式はharf, float16など
+
+### 浮動小数点数の中身(ビット列パターン)
