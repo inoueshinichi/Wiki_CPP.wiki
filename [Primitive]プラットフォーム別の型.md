@@ -41,10 +41,11 @@
 + 指数部バイアス = 0x0f = 15
 + 記録された指数の0x00と0x1fは特別に扱われる
 真の指数を得るためには, 記録された指数から15を引く.  
+
 | 指数 | 仮数 == 0 | 仮数 != 0 | 式 |
 | :--: | :--: | :--: | :--: |
-| 0X00 | 0, -0 | 非正規化数 | $ (-1)^{signbit} 2^{-14} 0.significandbits_{2} $ |
-| 0X01 ~ 0X1E | 正規化数 | 正規化数 | $ (-1)^{signbit} 2^{exponentbit_{2}-15} 1.significandbits_{2} $ |
+| 0X00 | 0, -0 | 非正規化数 |  $(-1)^{signbit} 2^{-14} 0.significandbits_{2}$  |
+| 0X01 ~ 0X1E | 正規化数 | 正規化数 |  $(-1)^{signbit} 2^{exponentbit_{2}-15} 1.significandbits_{2}$  |
 | 0X1F | ±無限大 | Nan(quiet, signaling) | - |
 
 + STLの<cmath>に bool signbit(float,double,long double)の関数がある. 浮動小数点数が負数の場合True, 正数の場合Falseを返す.
