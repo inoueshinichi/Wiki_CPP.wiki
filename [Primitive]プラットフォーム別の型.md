@@ -1,0 +1,23 @@
+### 参考
++ https://learn.microsoft.com/ja-jp/cpp/cpp/data-type-ranges?view=msvc-170
+
+### 整数
+| 組み込み型 | 値の範囲 | バイト数 | ビット数 | 主なエイリアス |
+| :--: | :--: | :-- | :-- | :-- |
+| bool | 0 or 0以外 | 1 | 8 | BOOL(Windows), boolean |
+| char | -128 ~ 127 | 1 | 8 | char_t, schar, byte, sbyte, __int8 |
+| unsigned char | 0 ~ 255 | 1 | 8 | uchar, byte, uint8, uint8_t, unsigned __int8 |
+| wchar | -32,768 ~ 32,767 | 2 | 16 | WCHAR(Windows), wchar_t, __wchar, int16, int16_t, __int16 |
+| short | -32,768 ~ 32,767 | 2 | 16 | WORD(Windows), int16, int16_t, __int16 |
+| unsigned short | 0 ~ 65,535 | 2 | 16 | ushort, uint16, uint16_t, unsigned __int16 |
+| int | -2,147,483,648 ~ 2,147,483,647 | 4 | 32 | long(Windows 32bit), int32, int32_t, __int32, signed |
+| unsigned int | 0 ~ 4,294,967,295 | 4 | 32 | DWORD(Windows), unsigned long(Windows 32bit), uint32, uint32_t, unsigned __int32, unsigned |
+| long | -9,223,372,036,854,775,808 ~ 9,223,372,036,854,775,807 | 8 (4:Windows 32bit) | 64(32:Windows 32bit) | long long(Unix), int(Windows 32bit), int64, int64_t, __int64 |
+| unsigned long | 0 ~ 18,446,744,073,709,551,615 | 8 (4:Windows 32bit) | 64(32:Windows 32bit) | ulong, uint64, uint64_t, unsigned __int64 |
+| long long | -9,223,372,036,854,775,808 ~ 9,223,372,036,854,775,807 | 8 | 64 | longlong, int64, int64_t, __int64 |
+| unsigned long long | 0 ~ 18,446,744,073,709,551,615 | 8 | 64 | ulonglong, uint64, uint64_t, unsigned __int64 |
+
+### 浮動小数点数
+| 組み込み型 | 値の範囲 | バイト数 | ビット数 | 主なエイリアス |
+| float | 3.4E +/- 38 (7 桁) | 4 | 32 | なし |
+| double | 1.7E +/- 308 (15 桁) | 8 | 64 | long double |
