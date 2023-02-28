@@ -2,6 +2,7 @@
 + https://learn.microsoft.com/ja-jp/cpp/cpp/data-type-ranges?view=msvc-170
 + https://ja.wikipedia.org/wiki/%E5%8D%8A%E7%B2%BE%E5%BA%A6%E6%B5%AE%E5%8B%95%E5%B0%8F%E6%95%B0%E7%82%B9%E6%95%B0
 + https://cpprefjp.github.io/reference/cmath/signbit.html
++ https://ja.wikipedia.org/wiki/%E9%9D%9E%E6%AD%A3%E8%A6%8F%E5%8C%96%E6%95%B0
 
 ### 整数
 | 組み込み型 | 値の範囲 | バイト数 | ビット数 | 主なエイリアス |
@@ -30,6 +31,11 @@
 
 ### 浮動小数点数の解釈
 + 作成中
+
+### 非正規化数
++ 作成中
++ 0に限りなく近すぎて, 正規化された浮動小数点数方式で表すことのできない特別な数値(極端に0に近しい数値)
++ e.g C言語のdoubleについて, <float.h>で`DBL_MIN`と定義された正規化数の最小値より小さい数
 
 ### 半精度浮動小数点数
 + IEEE754-2008でbinary16として公式化された
