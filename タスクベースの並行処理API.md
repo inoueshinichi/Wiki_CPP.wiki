@@ -30,3 +30,12 @@ else
 }
 ```
 
+### 完全並行タスク
+```
+template <typename F, typename... Args>
+inline std::future<typename std::invoke_of<F(Args...)>::type>
+reallyAsync(F&& f, Args&&... params)
+{
+  return std::async(std::launch::async, std::forward<F>(f), std::forward<Args>(params)...);
+}
+```
